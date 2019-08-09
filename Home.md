@@ -1,8 +1,1 @@
-Welcome to the Meani.mo.Vision wiki!
-Name main page should be "Home", Do not edit this name.
-# Mark
-## Down
-### Is
-#### Okay
-
-You can link any wiki page [like_this](https://github.com/modulabs/Meani.mo.Vision/wiki/test_post1)
+# Meani.mo.Vision 위키 페이지에 오신 것을 환영합니다. 
